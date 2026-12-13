@@ -20,6 +20,8 @@ Add-ons are features you can switch on or off in the [CadCraft](https://getcadcr
 - `docs/LAYOUTS.md`: **make your own workspace layout** — a data-only add-on of kind `workspace` (`<name>.ccworkspace.json`) that arranges
   the apps' building blocks (ribbon, toolbox, info box, palettes, view tabs…) in every app; `examples/layout-drawing-first/` is one, with
   its test.
+- `examples/vector-studio/` and `examples/draw-studio/`: two larger examples, vector art tools on layout sheets (paths and nodes,
+  fills, shaping, SVG). Each has a `listing/` folder, and `listing/limits.md` says what was tried and what is missing.
 
 `tools/` is the same in the template and in each code example (the layout example has its own, smaller tools).
 

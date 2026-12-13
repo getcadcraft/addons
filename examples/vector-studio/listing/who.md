@@ -1,0 +1,3 @@
+- Drafters who add a logo or a title block graphic to a sheet.
+- Designers laying out signs or presentation graphics beside CadCraft geometry.
+- Anyone who needs to bring SVG art into a drawing or send sheet art out as SVG.

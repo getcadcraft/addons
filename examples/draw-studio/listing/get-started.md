@@ -1,0 +1,6 @@
+- Check that the add-on is on in Settings, General, Add-ons.
+- Open a layout tab.
+- Type DSRECT or DSELLIPSE and click two corners.
+- Type DSFILL, select the shape and give a colour.
+- Draw a second shape, type DSWELD and pick both, the target last.
+- Type EXPORT to save the art as SVG.

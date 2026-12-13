@@ -1,0 +1,9 @@
+{
+  "name": "cadcraft-addon-vector-studio",
+  "private": true,
+  "type": "module",
+  "description": "Vector art tools for CadCraft.",
+  "license": "Apache-2.0",
+  "scripts": { "test": "node tools/addon-test.mjs", "pack": "node tools/addon-pack.mjs" },
+  "engines": { "node": ">=20" }
+}

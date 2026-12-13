@@ -1,0 +1,13 @@
+{
+  "id": "local.draw-studio",
+  "name": "Draw Studio",
+  "version": "0.1.0",
+  "apps": ["cadcraft"],
+  "api": "1.0",
+  "license": "Apache-2.0",
+  "entry": "./main.js",
+  "permissions": ["commands", "toolbar", "panel", "objects", "files", "storage"],
+  "description": "Vector drawing on layout sheets: curves and nodes, shaping, fills and outlines, contour, blend, clipping, SVG.",
+  "author": "CadCraft Studio",
+  "lang": "./lang/"
+}

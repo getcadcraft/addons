@@ -1,0 +1,8 @@
+{
+  "name": "cadcraft-addon-draw-studio",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": { "test": "node tools/addon-test.mjs", "pack": "node tools/addon-pack.mjs" },
+  "engines": { "node": ">=20" }
+}

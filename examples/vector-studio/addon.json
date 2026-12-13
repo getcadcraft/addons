@@ -1,0 +1,13 @@
+{
+  "id": "local.vector-studio",
+  "name": "Vector Studio",
+  "version": "0.1.0",
+  "apps": ["cadcraft"],
+  "api": "1.0",
+  "license": "Apache-2.0",
+  "entry": "./main.js",
+  "permissions": ["commands", "toolbar", "panel", "files", "storage"],
+  "description": "Vector art on your sheets: pen and shapes, fills and gradients, path combine, align, artboards and SVG.",
+  "author": "CadCraft Studio",
+  "lang": "./lang/"
+}

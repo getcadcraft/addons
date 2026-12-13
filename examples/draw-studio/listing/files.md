@@ -1,0 +1,1 @@
+IMPORT offers SVG drawings and turns the shapes it can read into Draw Studio objects; anything left out is reported. EXPORT writes the Draw Studio shapes of the current space as SVG, or, when there are none, the other shapes and text it understands. In the drawing the shapes are saved with the file.

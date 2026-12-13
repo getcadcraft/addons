@@ -1,0 +1,11 @@
+- Draw rectangles, ellipses, polygons, stars, page frames, Bezier curves and freehand strokes.
+- Move nodes by their grips, and add nodes.
+- Turn a circle into an editable shape.
+- Set the fill, the outline colour and width, a linear gradient and transparency.
+- Change fill and outline from the Properties fields.
+- Weld, trim, intersect, subtract the back objects from the front one, combine and break apart.
+- Clip shapes inside a frame and take them out again.
+- Make contours and blends, and step and repeat copies.
+- Set the page size of a layout.
+- Export to SVG with gradients and clipping, and import SVG shapes.
+- Refuse, with a message, a shape with more nodes than one CadCraft object can hold.

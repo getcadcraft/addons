@@ -1,0 +1,6 @@
+- Check that the add-on is on in Settings, General, Add-ons.
+- Open a layout tab.
+- Type VSRECT or VSPEN and click the points.
+- Type VSFILL or VSSTROKE, select the object and give a colour.
+- Draw a second shape over the first and type VSUNITE.
+- Type EXPORT to save the art as SVG.

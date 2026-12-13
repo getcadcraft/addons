@@ -1,0 +1,1 @@
+IMPORT offers SVG vector art and adds the shapes it can read to the drawing. EXPORT writes the vector art of the current space as an SVG file; when there is no vector art, it writes the ordinary shapes it understands. Artboard frames are not written. In the drawing itself the art is splines and hatches, saved with the file.

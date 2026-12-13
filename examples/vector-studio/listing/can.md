@@ -1,0 +1,11 @@
+- Draw paths with the pen, including pulled handles, open or closed. An open path gets no fill.
+- Draw rectangles, ellipses, polygons and stars.
+- Turn a polyline with arcs into a vector object.
+- Add and delete anchor points, and switch an anchor between corner and smooth.
+- Keep the fill with its path when an anchor is moved.
+- Set the fill colour, the stroke colour and width, a linear gradient and opacity, or remove the stroke and bring it back.
+- Unite, subtract, intersect or exclude closed shapes, with curves kept as curves.
+- Distribute, align, bring to the front, group and ungroup objects.
+- Draw an artboard frame from a preset size. The frame is left out of SVG export.
+- Export sheet art to SVG and import SVG shapes, including gradients.
+- Refuse, with a message, an object with more detail than CadCraft can keep on it.

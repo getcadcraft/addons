@@ -1,0 +1,3 @@
+- Drafters who finish a sheet with a logo, sign or title block graphic.
+- Designers who work with shaping tools such as weld, trim and contour.
+- Anyone who needs to bring SVG art onto a layout or send it out again.
