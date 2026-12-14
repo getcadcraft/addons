@@ -8,6 +8,6 @@
   "entry": "./main.js",
   "permissions": ["commands", "toolbar", "panel", "objects", "files", "storage"],
   "description": "Vector drawing on layout sheets: curves and nodes, shaping, fills and outlines, contour, blend, clipping, SVG.",
-  "author": "CadCraft Studio",
+  "author": "DraftCraft Engineering Ventures {D.E.V.}",
   "lang": "./lang/"
 }
